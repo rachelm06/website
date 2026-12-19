@@ -211,8 +211,10 @@ h2 {
 .bio-photo img {
   width: 100%;
   height: auto;
+  aspect-ratio: 1;
   display: block;
   object-fit: cover;
+  object-position: 55% center;
   border-radius: 50%;
 }
 
